@@ -78,7 +78,7 @@ Konsep pendamping kepatuhan pengobatan tuberkulosis (TB) dengan dukungan AI. Dir
 
 ## Temukan saya
 
-- GitHub: [github.com/NabilStaniSyabana](https://github.com/NabilStaniSyabana)
+- GitHub: https://github.com/NabilStaniSyabana
 - LinkedIn: **TODO — tambahkan tautan profil LinkedIn atau hapus baris ini**
 - Email: **TODO — tambahkan email publik atau hapus baris ini**
 
