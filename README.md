@@ -10,7 +10,7 @@ GITHUB PROFILE README — TEMPLATE
 <!-- Banner dekoratif; boleh dihapus jika gambar dari layanan eksternal tidak tampil. -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1220,55:123B4A,100:16A6A1&text=Halo,%20saya%20seorang%20developer&fontColor=F4FAFC&fontSize=28&fontAlignY=38&desc=Belajar%20membangun%20produk%20digital%20yang%20berguna&descAlignY=60&descSize=14" alt="Banner profil" />
 
-# Halo, saya **[NAMA KAMU]** 👋
+# Halo, saya **Nabil Stani Sya'bana** 👋
 
 ### Mahasiswa D4 Rekayasa Perangkat Lunak · Politeknik Negeri Indramayu
 
