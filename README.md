@@ -1,6 +1,6 @@
 <!--
 GITHUB PROFILE README — TEMPLATE
-1. Ganti USERNAME_KAMU dengan username GitHub kamu (Ctrl+H / Replace All).
+1. Ganti NabilStaniSyabana dengan username GitHub kamu (Ctrl+H / Replace All).
 2. Ganti semua TODO dengan tautan atau detail milikmu. Hapus bagian yang belum ingin ditampilkan.
 3. Repo profil harus bernama persis sama dengan username GitHub-mu.
 -->
@@ -16,8 +16,8 @@ GITHUB PROFILE README — TEMPLATE
 
 Merancang dan membangun aplikasi web serta mobile—dari antarmuka sampai backend.
 
-[![GitHub](https://img.shields.io/badge/GitHub-USERNAME_KAMU-111827?style=flat&logo=github&logoColor=white)](https://github.com/USERNAME_KAMU)
-[![Profile views](https://komarev.com/ghpvc/?username=USERNAME_KAMU&style=flat&color=0f766e&label=Profile%20views)](https://github.com/USERNAME_KAMU)
+[![GitHub](https://img.shields.io/badge/GitHub-NabilStaniSyabana-111827?style=flat&logo=github&logoColor=white)](https://github.com/NabilStaniSyabana)
+[![Profile views](https://komarev.com/ghpvc/?username=NabilStaniSyabana&style=flat&color=0f766e&label=Profile%20views)](https://github.com/NabilStaniSyabana)
 
 </div>
 
@@ -56,7 +56,7 @@ Ekosistem layanan petshop dengan **backend Laravel**, **website React**, dan **a
 `Laravel` `React` `Flutter`
 
 <!-- TODO: Setelah repository tersedia, ubah judul proyek menjadi tautan, misalnya:
-### [🐾 ReRe Petshop](https://github.com/USERNAME_KAMU/NAMA-REPO)
+### [🐾 ReRe Petshop](https://github.com/NabilStaniSyabana/NAMA-REPO)
 -->
 
 ### 💙 NAFASMU
@@ -71,14 +71,14 @@ Konsep pendamping kepatuhan pengobatan tuberkulosis (TB) dengan dukungan AI. Dir
 <!-- Opsional: widget pihak ketiga bisa sesekali tidak tersedia. Hapus dua gambar ini bila tidak tampil. -->
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&hide_border=true&bg_color=0b1220&title_color=5eead4&icon_color=5eead4&text_color=e5e7eb&rank_icon=github" alt="Statistik GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_KAMU&layout=compact&hide_border=true&bg_color=0b1220&title_color=5eead4&text_color=e5e7eb" alt="Bahasa pemrograman teratas" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NabilStaniSyabana&show_icons=true&hide_border=true&bg_color=0b1220&title_color=5eead4&icon_color=5eead4&text_color=e5e7eb&rank_icon=github" alt="Statistik GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NabilStaniSyabana&layout=compact&hide_border=true&bg_color=0b1220&title_color=5eead4&text_color=e5e7eb" alt="Bahasa pemrograman teratas" />
 
 </div>
 
 ## Temukan saya
 
-- GitHub: [github.com/USERNAME_KAMU](https://github.com/USERNAME_KAMU)
+- GitHub: [github.com/NabilStaniSyabana](https://github.com/NabilStaniSyabana)
 - LinkedIn: **TODO — tambahkan tautan profil LinkedIn atau hapus baris ini**
 - Email: **TODO — tambahkan email publik atau hapus baris ini**
 
@@ -87,3 +87,4 @@ Konsep pendamping kepatuhan pengobatan tuberkulosis (TB) dengan dukungan AI. Dir
 *Terima kasih sudah mampir. Silakan lihat proyek-proyek saya dan tinggalkan masukan!*
 
 </div>
+
